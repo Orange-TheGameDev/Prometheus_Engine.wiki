@@ -8,7 +8,7 @@ Example: `var object = new Body(50, 50, 100, 100);`
 
 This will create an object at 50 on the X axis and 50 on the Y axis that has a size of 64 x 64 pixels.
 
-# SPRITE
+# Sprite
 A sprite is used to show images on the screen.
 
 ### Sprite Arguments:
