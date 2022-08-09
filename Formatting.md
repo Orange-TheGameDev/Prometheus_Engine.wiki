@@ -1,7 +1,7 @@
 # How To Format Your Prometheus Game A.K.A How To Make Your Game Work
 
 
-### Game Loops
+## Game Loops
 
 There are two different kinds of game loops used in Prometheus development:
 
@@ -33,5 +33,28 @@ Animation loops are done like this:
 `}`
 
 
-### The Tick Function
+
+
+
+
+## The Tick Function
+
+the tick function (wrote as `tick();`) is a function that does some of the heavy lifting for you.
+
+Don't want to make a for loop that goes through every sprite and draws them to the screen? Me neither.
+
+Tick covers things like that for you. It also clears the canvas so you don't get eyesores like this:
+
+![image](https://user-images.githubusercontent.com/90574343/183781429-3c545bf9-84d0-41d6-8572-21d396043cf1.png)
+
+Always make sure to write `tick();` at the bottom of your game loop to avoid things like this.
+
+
+
+
+
+
+
+
+
 
