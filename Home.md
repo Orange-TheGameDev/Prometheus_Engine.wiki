@@ -1,5 +1,5 @@
-#Prometheus Engine Documentation
-This Wiki hold all the information you need to know about Prometheus Engine.
+# PROMETHEUS ENGINE DOCUMENTATION
+A handy guide to Prometheus Engine
 
 ### Important Pages:
 
