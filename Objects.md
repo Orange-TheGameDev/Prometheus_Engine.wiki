@@ -1,4 +1,5 @@
-#Body
+# Body
+
 The most basic of all objects, a body has only 4 attributes; _x, y, width, height_.
 
 These define the position and size of the object.
