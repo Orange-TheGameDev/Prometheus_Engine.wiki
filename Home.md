@@ -3,9 +3,9 @@ This Wiki hold all the information you need to know about Prometheus Engine.
 
 ### Important Pages:
 
-[[Objects]]
+Beginners Guide to Prometheus
 
-Drawing Sprites
+[[Objects]]
 
 Getting Input
 
