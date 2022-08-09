@@ -9,3 +9,6 @@ Everything you need, be it a place to start or a simple reference, is all stored
 
 [[Input]]
 
+[[Collision]]
+
+[[Formatting]]
