@@ -1,5 +1,14 @@
+#Body
+The most basic of all objects, a body has only 4 attributes; _x, y, width, height_.
+
+These define the position and size of the object.
+
+Example: `var object = new Body(50, 50, 100, 100);`
+
+This will create an object at 50 on the X axis and 50 on the Y axis that has a size of 64 x 64 pixels.
+
 # SPRITE
-A rather basic object, a sprite is used for showing images on the screen.
+A sprite is used to show images on the screen.
 
 ### Sprite Arguments:
 there are 5 arguments required to make a sprite: _image, x, y, width, height_.
