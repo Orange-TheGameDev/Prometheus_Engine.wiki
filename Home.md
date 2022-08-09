@@ -3,7 +3,7 @@ This Wiki hold all the information you need to know about Prometheus Engine.
 
 ### Important Pages:
 
-Objects:
+Objects: [[Objects]]
 
 Drawing Sprites:
 
