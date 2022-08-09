@@ -17,25 +17,20 @@ to port to desktop, you may want to use an Interval loop.
 Interval loops are done like this:
 
 
-function doStuff(){
-    //game code here
-    tick();
-}
+`function doStuff()`
 
-setInterval(doStuff, 16);
+`setInterval(doStuff, 16);`
 
 
 meaning that the function doStuff will repeat every 16 milliseconds.
 
 Animation loops are done like this:
 
-window.requestAnimationFrame(gameLoop);
+`window.requestAnimationFrame(gameLoop);`
 
-function gameLoop() {
-    //game code here
-    tick();
-    window.requestAnimationFrame(gameLoop);
-}
+`function gameLoop() {`
+`    window.requestAnimationFrame(gameLoop);`
+`}`
 
 
 ### The Tick Function
