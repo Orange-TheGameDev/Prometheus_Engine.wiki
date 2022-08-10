@@ -2,6 +2,13 @@
 
 We will be making a simple game where you collect diamonds to add to your score.
 
+### Before anything Else
+We need to set up the canvas. Luckily, Prometheus has a built in function for this!
+
+I'm going to set up my canvas to be 800 x 600 pixels. Set yours to be whatever you like.
+
+`setupCanvas(800, 600);`
+
 ## Creating The Player Sprite
 
 To create a sprite, create a new image (`let img = new Image();`) then set it's source to be the image you'd like (`img.src = "path-to-image.png";`). 
