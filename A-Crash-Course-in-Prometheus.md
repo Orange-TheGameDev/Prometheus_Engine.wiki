@@ -195,10 +195,10 @@ Your finished script should look something like this:
 setupCanvas(800, 600);
 
 let playerImg = new Image();
-playerImg.src = "player.png";
+playerImg.src = "path-to-image.png";
 
 let collectableImg = new Image();
-collectableImg.src = "collectable.png";
+collectableImg.src = "path-to-image.png";
 
 let playerSprite = new Sprite(playerImg, 50, 50, 128, 128);
 let collectibleSprite = new Sprite(collectibleImg, 250, 50, 128, 128);
