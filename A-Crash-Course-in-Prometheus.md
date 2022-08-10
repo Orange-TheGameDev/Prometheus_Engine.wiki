@@ -2,6 +2,8 @@
 
 We will be making a simple game where the player collects objects to add to their score.
 
+![image](https://user-images.githubusercontent.com/90574343/184002875-fb791c84-0486-444e-90fc-eb3fbba15b71.png)
+
 ### Before anything Else
 We need to set up the canvas. Luckily, Prometheus has a built in function for this!
 
