@@ -30,7 +30,7 @@ function gameLoop(){
     tick();
 }
 
-setInterval(gameLoop(), 16);
+setInterval(gameLoop, 16);
 ```
 
 Now that we have a simple game loop, we can start making stuff. But first, let's make sure
