@@ -1,4 +1,4 @@
-# How To Format Your Prometheus Game A.K.A How To Make Your Game Work
+# How To Format Your Prometheus Game, A.K.A How To Make Your Game Work
 
 
 ## Game Loops
