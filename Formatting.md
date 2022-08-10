@@ -47,7 +47,7 @@ Tick covers things like that for you. It also clears the canvas so you don't get
 
 ![image](https://user-images.githubusercontent.com/90574343/183781429-3c545bf9-84d0-41d6-8572-21d396043cf1.png)
 
-Always make sure to write `tick();` at the bottom of your game loop to avoid things like this.
+Always make sure to write `tick();` at the top of your game loop to avoid things like this.
 
 
 
