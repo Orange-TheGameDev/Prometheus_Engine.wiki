@@ -38,6 +38,8 @@ Now that we have a simple game loop, we can start making stuff. But first, let's
 our code matches. Here's what your script should look like:
 
 ```
+setupCanvas(800, 600);
+
 let img = new Image();
 img.src = "path-to-image.png";
 
