@@ -10,4 +10,6 @@ After we have the image, we need to create a sprite to hold it.
 
 `let playerSprite = new Sprite(img, 50, 50, 64 64);`
 
-Now that we have a sprite, let's make a player to attach it to.
+But before we can make the player, let's make a game loop.
+
+## Making The Game Loop
