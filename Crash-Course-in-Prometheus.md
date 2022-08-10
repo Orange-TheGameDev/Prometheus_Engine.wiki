@@ -13,3 +13,16 @@ After we have the image, we need to create a sprite to hold it.
 But before we can make the player, let's make a game loop.
 
 ## Making The Game Loop
+
+create a function called gameLoop, and inside we wil put the tick function.
+
+After that, we'll set an interval to have the function run every 16 milliseconds.
+
+```
+function gameLoop(){
+    tick();
+}
+
+setInterval(gameLoop(), 16);
+```
+
