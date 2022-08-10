@@ -142,9 +142,8 @@ function movePlayer(){
 }
 
 function gameLoop(){
-
-    playerSprite.attach(player);
     tick();
+    playerSprite.attach(player);
 }
 
 setInterval(gameLoop, 16);
@@ -178,7 +177,95 @@ function collectibleLogic(){
 
 In this function, we check if the collectible is overlapping with the player. If so, we use
 
-Prometheus's generateRandomInteger function to generate new X and Y positions and add 1 to the score.
+Prometheus's generateRandomInteger function to generate new X and Y positions on the screen and then add 1 to the score.
 
 Call this function in the game loop, and rejoice! There is only one thing left to do!
+
+## Display the score
+
+The last step of your journey before you complete the Crash Course in Prometheus Engine.
+
+All it takes is one line using the write function of Prometheus.
+
+Inside of your game loop, add ``write("score" + score, 50, 25);``. Now you've done it, you've completed a game!
+
+Your finished script should look something like this:
+
+```
+setupCanvas(800, 600);
+
+let playerImg = new Image();
+playerImg.src = "player.png";
+
+let collectableImg = new Image();
+collectableImg.src = "collectable.png";
+
+let playerSprite = new Sprite(playerImg, 50, 50, 128, 128);
+let collectibleSprite = new Sprite(collectibleImg, 250, 50, 128, 128);
+
+let player = new KinematicBody(50, 50, 128, 128);
+let collectible = new KinematicBody(400, 75, 128, 128);
+
+speed = 5;
+playerX = 50;
+playerY = 50;
+
+score = 0;
+
+function movePlayer(){
+    
+    hspd = 0;
+    vspd = 0;
+    
+    if(keyDown[w]){
+        vspd -= speed;
+    }
+    if(keyDown[s]){
+        vspd += speed;
+    }
+    if(keyDown[a]){
+        hspd -= speed;
+    }
+    if(keyDown[d]){
+        hspd += speed;
+    }
+    
+    playerX += hspd;
+    playerY += vspd;
+    
+    player.move(playerX, playerY);
+    
+}
+
+function collectibleLogic(){
+    
+    if(overlap(player, collectible)){
+        
+        let new_x = generateRandomInteger(10, 700);
+        let new_y = generateRandomInteger(10, 500);
+        
+        collectible.move(new_x, new_y);
+        score += 1;
+        
+    }
+    
+}
+
+function gameLoop(){
+    tick();    
+
+    movePlayer();
+    collectibleLogic();
+    
+    playerSprite.attach(player);
+    collectibleSprite.attach(collectible);
+    
+    write("score:" + score, 50, 25);
+}
+
+setInterval(gameLoop, 16);
+
+```
+
+
 
