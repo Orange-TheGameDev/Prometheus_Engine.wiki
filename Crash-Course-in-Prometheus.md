@@ -1,6 +1,6 @@
 ## What Will We be Making?
 
-We will be making a simple game where you collect diamonds to add to your score.
+We will be making a simple game where the player collects objects to add to their score.
 
 ### Before anything Else
 We need to set up the canvas. Luckily, Prometheus has a built in function for this!
@@ -49,7 +49,7 @@ function gameLoop(){
     tick();
 }
 
-setInterval(gameLoop(), 16);
+setInterval(gameLoop, 16);
 
 ```
 
@@ -147,10 +147,38 @@ function gameLoop(){
     tick();
 }
 
-setInterval(gameLoop(), 16);
+setInterval(gameLoop, 16);
 ```
 
+## Creating the Collectible
 
+Create a variable called score and assign it to zero.
 
+Using the same process as the player sprite, create a sprite for the collectible.
 
+Now create a kinematic body, but this time with the X as 200 instead of 50.
+
+Attach the sprite to the body. Next, let's make a function called collectibleLogic.
+
+```
+function collectibleLogic(){
+    
+    if(overlap(player, collectible)){
+        
+        let new_x = generateRandomInteger(10, 700);
+        let new_y = generateRandomInteger(10, 500);
+        
+        collectible.move(new_x, new_y);
+        score += 1;
+        
+    }
+    
+}
+```
+
+In this function, we check if the collectible is overlapping with the player. If so, we use
+
+Prometheus's generateRandomInteger function to generate new X and Y positions and add 1 to the score.
+
+Call this function in the game loop, and rejoice! There is only one thing left to do!
 
