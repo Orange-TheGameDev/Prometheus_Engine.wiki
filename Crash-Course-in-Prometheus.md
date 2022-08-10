@@ -43,6 +43,8 @@ setupCanvas(800, 600);
 let img = new Image();
 img.src = "path-to-image.png";
 
+let playerSprite = new Sprite(img, 50, 50, 64 64);
+
 function gameLoop(){
     tick();
 }
