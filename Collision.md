@@ -2,9 +2,12 @@
 
 ## Overlap
 
-check if two objects overlap
+Overlap will check if two objects are overlapping.
 
-Example: `if(overlap(player, goal)) //Do stuff`
+**Example:**
 
-
-Currently Overlap is the only form of collision.
+```
+if( overlap(Player, Explosive) ){
+    Explosive.explode();
+}
+```
