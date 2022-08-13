@@ -9,4 +9,4 @@ Everything you need, be it a place to start or a simple reference, is all stored
 
 [[Objects]]
 
-[[Input]]
+[[Functions]]
