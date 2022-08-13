@@ -7,7 +7,7 @@ Overlap will check if two objects are overlapping.
 **Example:**
 
 ```
-if( overlap(Player, Explosive) ){
+if (overlap(Player, Explosive)){
     Explosive.explode();
 }
 ```
