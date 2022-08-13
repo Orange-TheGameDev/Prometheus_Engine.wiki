@@ -1,3 +1,16 @@
+## Setting Up The Project
+
+### What you will need
+ - An IDE with JavaScript support
+ - A browser of your choice
+ - the Prometheus folder and the Boilerplate.html file
+
+### How to start the project
+Create a folder named after your game. Copy Boilerplate.html and the Prometheus folder into it.
+After that, create a file called "main.js". Open the file in your IDE of choice and you're ready
+to start!
+
+
 ## What Will We be Making?
 
 We will be making a simple game where the player collects objects to add to their score.
