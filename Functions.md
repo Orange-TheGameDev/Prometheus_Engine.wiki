@@ -38,7 +38,7 @@ if (keyDown[space]){
 }
 ```
 
-**Notes: **
+**Notes:**
 
 keyDown is different from other functions and uses square brackets to pass arguments.
 
