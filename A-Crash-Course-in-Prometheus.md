@@ -82,7 +82,7 @@ Next up, we're gonna make it move.
 
 first, create 3 variables: playerX, playerY, and speed. set playerX and playerY to 0, and set speed to 5 (adjust to your liking).
 
-Next, create a function called playerMove.
+Next, create a function called movePlayer.
 
 ```
 function movePlayer(){
