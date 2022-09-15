@@ -3,13 +3,13 @@
 The most basic of all objects. 
 
 ### Body Attributes
-a body has only 4 attributes; _x, y, width, height_.
+a body has 5 attributes; _name, x, y, width, height_.
 
 These define the position and size of the object.
 
-Example: `var object = new Body(150, 520, 100, 100);`
+Example: `var object = new Body("B", 150, 520, 100, 100);`
 
-This will create an object at 150 on the X axis and 520 on the Y axis that has a size of 100 x 100 pixels.
+This will create an object at 150 on the X axis and 520 on the Y axis that has a size of 100 x 100 pixels. It's name will be B.
 
 # Kinematic Body
 A Kinematic body is a body that is moved through code.
