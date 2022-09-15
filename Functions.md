@@ -66,4 +66,24 @@ stopAudio will stop a previously loaded audio file and set its time to zero.
 
 `stopAudio("Pickup");`
 
+## Delete Things
+
+### deleteObject
+the deleteObject function takes 1 argument: objectName
+
+deleteObject will remove an object from the gameObjects list, meaning it will no longer be calculated.
+
+**Example:**
+
+`deleteObject(enemy);`
+
+### deleteSprite
+the deleteSprite function takes 1 argument: sprite
+
+deleteSprite will remove a sprite from the sprites list, meaning it will no longer be rendered.
+
+**Example:**
+
+`deleteSprite(enemySprite);`
+
 
