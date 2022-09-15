@@ -1,6 +1,6 @@
 ## Input and Text functions
 
-## keyDown
+### keyDown
 the keyDown function will check if a key is being pressed.
 
 **Example:**
